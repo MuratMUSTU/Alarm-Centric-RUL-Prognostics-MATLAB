@@ -18,7 +18,7 @@ Experiments use the publicly available NASA C-MAPSS FD001 and FD002 datasets. FD
 
 ## 1. Repository Contents
 
-### 1.1 Main scripts
+### 1.1 Main scripts (in code file)
 
 | File | Purpose |
 |---|---|
@@ -30,7 +30,7 @@ Experiments use the publicly available NASA C-MAPSS FD001 and FD002 datasets. FD
 | `MUSTU6r_FD001_DL_CNN.m` | 1-D CNN regression baseline (single network, fixed seed). |
 | `MUSTU7r_FD002_Class3.m` | **FD002 cross-condition robustness experiments.** FD002-specific regime-aware preprocessing and normalization, the three predictor-set strategies (Steps 11A/11B/11C), Stage II development (Steps 12–14), test evaluation (Step 15), and engine-level worst-case aggregation (Step 16). |
 
-### 1.2 Helper functions
+### 1.2 Helper functions (in code file)
 
 | File | Purpose |
 |---|---|
@@ -38,7 +38,7 @@ Experiments use the publicly available NASA C-MAPSS FD001 and FD002 datasets. FD
 | `initialPoints.m` | Initial points for `bayesopt`: the Stage I (Classification Learner) preset followed by seeded random points. |
 | `trainClassifier.m` | Training function exported from Classification Learner, used for external retraining and validation in Stage I. |
 
-### 1.3 Feature-selection files
+### 1.3 Feature-selection files (in data file)
 
 | File | Content |
 |---|---|
@@ -48,7 +48,7 @@ Experiments use the publicly available NASA C-MAPSS FD001 and FD002 datasets. FD
 
 mRMR ranking uses the three-state failure-proximity label as the target variable and is computed on training engines only.
 
-### 1.4 Processed data files
+### 1.4 Processed data files (in data file)
 
 These files contain processed C-MAPSS data. They allow each script to be run from its loading step without repeating the earlier preprocessing steps.
 
